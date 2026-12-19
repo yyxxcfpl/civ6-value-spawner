@@ -178,8 +178,15 @@ GameEvents.VS_Execute 注册=true
 
 ---
 
+## 使用范围与声明
+
+- 本 mod 是**非官方、免费、开源**的玩家作品，与 Firaxis Games、2K、Steam 没有任何关联，也未获其背书或授权。
+- 仅供**单人游戏个人使用**。请勿在多人对局中用它在竞争中获取不公平优势，请勿用于任何商业用途（出售、付费墙、付费赞助解锁等）。
+- 本仓库只包含我们自己编写的 Lua 脚本与文本文件：**不包含**任何 Firaxis / 2K 的美术、音频、数据文件，也不包含游戏本体。使用本 mod 需要你自己拥有的正版《文明6》。
+- 本 mod 只通过游戏公开给 mod 的接口（`AddGameplayScripts`、`AddUserInterfaces`、`PlayerOperations.EXECUTE_SCRIPT`、`GameEvents` 等）改变运行中的数值，不修改游戏本体文件、不绕过任何 DRM。
+
 ## 许可
 
-代码与文本以 [MIT License](LICENSE) 发布。本仓库不包含任何 Firaxis Games / 2K 的美术、音频或游戏数据文件；运行需要玩家自有的正版《文明6》。
+代码与文本以 [MIT License](LICENSE) 发布。运行需要玩家自有的正版《文明6》。
 
 本 mod 为非官方作品，与 Firaxis Games、2K、Steam 均无关联。
