@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<!-- ===== 简体中文 ===== -->
+		<Row Tag="LOC_VS_OPEN_BUTTON" Language="zh_Hans_CN">
+			<Text>数值生成</Text>
+		</Row>
+		<Row Tag="LOC_VS_OPEN_BUTTON_TT" Language="zh_Hans_CN">
+			<Text>生成金币 / 回合金币 / 信仰 / 外交点数</Text>
+		</Row>
+		<Row Tag="LOC_VS_HIDE_BUTTON" Language="zh_Hans_CN">
+			<Text>收起</Text>
+		</Row>
+		<Row Tag="LOC_VS_TITLE" Language="zh_Hans_CN">
+			<Text>数值生成器</Text>
+		</Row>
+		<Row Tag="LOC_VS_HINT_LINE" Language="zh_Hans_CN">
+			<Text>输入数额后点下面按钮；负数额可反向扣减</Text>
+		</Row>
+		<Row Tag="LOC_VS_BALANCE_LINE" Language="zh_Hans_CN">
+			<Text>金币 %s　回合金 +%s/回合　信仰 %s　外交点数 %s</Text>
+		</Row>
+		<Row Tag="LOC_VS_GOLD_BUTTON" Language="zh_Hans_CN">
+			<Text>金币 +N</Text>
+		</Row>
+		<Row Tag="LOC_VS_GOLD_BUTTON_TT" Language="zh_Hans_CN">
+			<Text>一次性把输入数额的金币加进金库</Text>
+		</Row>
+		<Row Tag="LOC_VS_GOLD_PER_TURN_BUTTON" Language="zh_Hans_CN">
+			<Text>回合金 = N</Text>
+		</Row>
+		<Row Tag="LOC_VS_GOLD_PER_TURN_BUTTON_TT" Language="zh_Hans_CN">
+			<Text>把你输入的数额设成每回合自动到账的金币</Text>
+		</Row>
+		<Row Tag="LOC_VS_FAITH_BUTTON" Language="zh_Hans_CN">
+			<Text>信仰 +N</Text>
+		</Row>
+		<Row Tag="LOC_VS_FAITH_BUTTON_TT" Language="zh_Hans_CN">
+			<Text>一次性把输入数额的信仰加进信仰池</Text>
+		</Row>
+		<Row Tag="LOC_VS_FAVOR_BUTTON" Language="zh_Hans_CN">
+			<Text>外交点数 +N</Text>
+		</Row>
+		<Row Tag="LOC_VS_FAVOR_BUTTON_TT" Language="zh_Hans_CN">
+			<Text>一次性把输入数额的外交点数加给你</Text>
+		</Row>
+		<Row Tag="LOC_VS_CLEAR_BUTTON" Language="zh_Hans_CN">
+			<Text>回合金清零</Text>
+		</Row>
+		<Row Tag="LOC_VS_CLEAR_BUTTON_TT" Language="zh_Hans_CN">
+			<Text>关掉每回合自动到账的金币（不影响已到账的）</Text>
+		</Row>
+		<Row Tag="LOC_VS_CLOSE_BUTTON" Language="zh_Hans_CN">
+			<Text>关闭</Text>
+		</Row>
+		<Row Tag="LOC_VS_GOLD" Language="zh_Hans_CN">
+			<Text>金币</Text>
+		</Row>
+		<Row Tag="LOC_VS_FAITH" Language="zh_Hans_CN">
+			<Text>信仰</Text>
+		</Row>
+		<Row Tag="LOC_VS_FAVOR" Language="zh_Hans_CN">
+			<Text>外交点数</Text>
+		</Row>
+		<Row Tag="LOC_VS_SENT" Language="zh_Hans_CN">
+			<Text>已提交，等待内核结算…</Text>
+		</Row>
+		<Row Tag="LOC_VS_DONE_PLUS" Language="zh_Hans_CN">
+			<Text>已生成：+%s %s</Text>
+		</Row>
+		<Row Tag="LOC_VS_DONE_MINUS" Language="zh_Hans_CN">
+			<Text>已扣减：-%s %s</Text>
+		</Row>
+		<Row Tag="LOC_VS_DONE_PER_TURN" Language="zh_Hans_CN">
+			<Text>已设置：每回合 +%s 金币</Text>
+		</Row>
+		<Row Tag="LOC_VS_PER_TURN_CLEARED" Language="zh_Hans_CN">
+			<Text>已关闭每回合金币</Text>
+		</Row>
+		<Row Tag="LOC_VS_ERR_NOT_NUMBER" Language="zh_Hans_CN">
+			<Text>请先输入一个数字。</Text>
+		</Row>
+		<Row Tag="LOC_VS_ERR_ZERO" Language="zh_Hans_CN">
+			<Text>数额不能为 0（要关回合金请用「回合金清零」）。</Text>
+		</Row>
+		<Row Tag="LOC_VS_ERR_TOO_BIG" Language="zh_Hans_CN">
+			<Text>数额太大，请分几次输入。</Text>
+		</Row>
+		<Row Tag="LOC_VS_ERR_PER_TURN_NEGATIVE" Language="zh_Hans_CN">
+			<Text>回合金不能是负数。</Text>
+		</Row>
+		<Row Tag="LOC_VS_ERR_NO_GAME" Language="zh_Hans_CN">
+			<Text>还没有进入游戏。</Text>
+		</Row>
+		<Row Tag="LOC_VS_ERR_NO_CHANNEL" Language="zh_Hans_CN">
+			<Text>没能把请求发给内核脚本，请查看 Lua.log。</Text>
+		</Row>
+		<Row Tag="LOC_VS_ERR_WRITE" Language="zh_Hans_CN">
+			<Text>写入失败（%s），请查看 Lua.log。</Text>
+		</Row>
+
+		<!-- ===== English ===== -->
+		<Row Tag="LOC_VS_OPEN_BUTTON" Language="en_US">
+			<Text>Values</Text>
+		</Row>
+		<Row Tag="LOC_VS_OPEN_BUTTON_TT" Language="en_US">
+			<Text>Spawn gold / gold per turn / faith / diplomatic favor</Text>
+		</Row>
+		<Row Tag="LOC_VS_HIDE_BUTTON" Language="en_US">
+			<Text>Hide</Text>
+		</Row>
+		<Row Tag="LOC_VS_TITLE" Language="en_US">
+			<Text>Value Spawner</Text>
+		</Row>
+		<Row Tag="LOC_VS_HINT_LINE" Language="en_US">
+			<Text>Enter an amount, then press a button below. Negative amounts subtract.</Text>
+		</Row>
+		<Row Tag="LOC_VS_BALANCE_LINE" Language="en_US">
+			<Text>Gold %s    Per-turn +%s    Faith %s    Favor %s</Text>
+		</Row>
+		<Row Tag="LOC_VS_GOLD_BUTTON" Language="en_US">
+			<Text>Gold +N</Text>
+		</Row>
+		<Row Tag="LOC_VS_GOLD_BUTTON_TT" Language="en_US">
+			<Text>Add the entered amount of gold to your treasury once</Text>
+		</Row>
+		<Row Tag="LOC_VS_GOLD_PER_TURN_BUTTON" Language="en_US">
+			<Text>Per-turn = N</Text>
+		</Row>
+		<Row Tag="LOC_VS_GOLD_PER_TURN_BUTTON_TT" Language="en_US">
+			<Text>Set the entered amount as gold received every turn</Text>
+		</Row>
+		<Row Tag="LOC_VS_FAITH_BUTTON" Language="en_US">
+			<Text>Faith +N</Text>
+		</Row>
+		<Row Tag="LOC_VS_FAITH_BUTTON_TT" Language="en_US">
+			<Text>Add the entered amount of faith once</Text>
+		</Row>
+		<Row Tag="LOC_VS_FAVOR_BUTTON" Language="en_US">
+			<Text>Favor +N</Text>
+		</Row>
+		<Row Tag="LOC_VS_FAVOR_BUTTON_TT" Language="en_US">
+			<Text>Add the entered amount of diplomatic favor once</Text>
+		</Row>
+		<Row Tag="LOC_VS_CLEAR_BUTTON" Language="en_US">
+			<Text>Clear per-turn gold</Text>
+		</Row>
+		<Row Tag="LOC_VS_CLEAR_BUTTON_TT" Language="en_US">
+			<Text>Stop the recurring per-turn gold (gold already received stays)</Text>
+		</Row>
+		<Row Tag="LOC_VS_CLOSE_BUTTON" Language="en_US">
+			<Text>Close</Text>
+		</Row>
+		<Row Tag="LOC_VS_GOLD" Language="en_US">
+			<Text>gold</Text>
+		</Row>
+		<Row Tag="LOC_VS_FAITH" Language="en_US">
+			<Text>faith</Text>
+		</Row>
+		<Row Tag="LOC_VS_FAVOR" Language="en_US">
+			<Text>diplomatic favor</Text>
+		</Row>
+		<Row Tag="LOC_VS_SENT" Language="en_US">
+			<Text>Sent, waiting for the game core…</Text>
+		</Row>
+		<Row Tag="LOC_VS_DONE_PLUS" Language="en_US">
+			<Text>Added: +%s %s</Text>
+		</Row>
+		<Row Tag="LOC_VS_DONE_MINUS" Language="en_US">
+			<Text>Removed: -%s %s</Text>
+		</Row>
+		<Row Tag="LOC_VS_DONE_PER_TURN" Language="en_US">
+			<Text>Set: +%s gold per turn</Text>
+		</Row>
+		<Row Tag="LOC_VS_PER_TURN_CLEARED" Language="en_US">
+			<Text>Per-turn gold cleared</Text>
+		</Row>
+		<Row Tag="LOC_VS_ERR_NOT_NUMBER" Language="en_US">
+			<Text>Please type a number first.</Text>
+		</Row>
+		<Row Tag="LOC_VS_ERR_ZERO" Language="en_US">
+			<Text>The amount cannot be 0 (use "Clear per-turn gold" to stop payments).</Text>
+		</Row>
+		<Row Tag="LOC_VS_ERR_TOO_BIG" Language="en_US">
+			<Text>That amount is too large; split it into several entries.</Text>
+		</Row>
+		<Row Tag="LOC_VS_ERR_PER_TURN_NEGATIVE" Language="en_US">
+			<Text>Per-turn gold cannot be negative.</Text>
+		</Row>
+		<Row Tag="LOC_VS_ERR_NO_GAME" Language="en_US">
+			<Text>No game loaded yet.</Text>
+		</Row>
+		<Row Tag="LOC_VS_ERR_NO_CHANNEL" Language="en_US">
+			<Text>Could not reach the game-core script; check Lua.log.</Text>
+		</Row>
+		<Row Tag="LOC_VS_ERR_WRITE" Language="en_US">
+			<Text>Write failed (%s); check Lua.log.</Text>
+		</Row>
+	</LocalizedText>
+</GameData>

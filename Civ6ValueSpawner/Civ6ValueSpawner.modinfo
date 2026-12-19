@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="17761585-B021-45F7-8B39-0A8FCDDC6A82" version="1">
+	<Properties>
+		<Name>Value Spawner (Gold / Per-turn Gold / Faith / Favor)</Name>
+		<Teaser>Type an amount to spawn gold, gold per turn, faith and diplomatic favor.</Teaser>
+		<Description>Adds an in-game panel below the top bar. Enter an amount to add gold, gold per turn, faith, or diplomatic favor. Diplomatic favor requires the Gathering Storm ruleset.</Description>
+		<Authors>DSH</Authors>
+		<EnabledByDefault>1</EnabledByDefault>
+		<ShowInBrowser>1</ShowInBrowser>
+		<CompatibleVersions>2.0</CompatibleVersions>
+	</Properties>
+	<InGameActions>
+		<UpdateText id="VS_InGameText">
+			<File>Text/VS_InGameText.xml</File>
+		</UpdateText>
+		<AddGameplayScripts id="VS_GameplayScripts">
+			<File>Scripts/ValueSpawner_Gameplay.lua</File>
+		</AddGameplayScripts>
+		<AddUserInterfaces id="VS_UserInterface">
+			<Properties>
+				<Context>InGame</Context>
+			</Properties>
+			<File>UI/ValueSpawner.xml</File>
+		</AddUserInterfaces>
+		<ImportFiles id="VS_Files">
+			<File>UI/ValueSpawner.xml</File>
+			<File>UI/ValueSpawner.lua</File>
+		</ImportFiles>
+	</InGameActions>
+	<Files>
+		<File>Scripts/ValueSpawner_Gameplay.lua</File>
+		<File>Text/VS_InGameText.xml</File>
+		<File>Text/VS_PackageText.xml</File>
+		<File>UI/ValueSpawner.lua</File>
+		<File>UI/ValueSpawner.xml</File>
+	</Files>
+</Mod>

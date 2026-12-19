@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Row Tag="LOC_VS_MOD_NAME" Language="zh_Hans_CN">
+			<Text>数值生成器（金币/回合金/信仰/外交点数）</Text>
+		</Row>
+		<Row Tag="LOC_VS_MOD_TEASER" Language="zh_Hans_CN">
+			<Text>输入数额，随意生成金币、每回合金币、信仰和外交点数。</Text>
+		</Row>
+		<Row Tag="LOC_VS_MOD_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>在游戏界面里输入数额，直接生成金币、每回合金币、信仰或外交点数。[NEWLINE][NEWLINE]右上角顶栏下方有「数值生成」按钮，点开输入数额，再点对应的按钮即可。[NEWLINE]负数额可以反向扣减（每回合金币除外）；「回合金清零」用来关掉每回合自动到账。[NEWLINE]每回合金币是每回合开始时直接结算进金库，不会显示在顶栏的「每回合收入」里。[NEWLINE][NEWLINE]需要《风云变幻》（Gathering Storm）规则集：外交点数只在该资料片中存在，非该规则集下整个 mod 不加载。[NEWLINE]建议单机使用；开了 mod 的对局不会解锁成就。</Text>
+		</Row>
+		<Row Tag="LOC_VS_MOD_NAME" Language="en_US">
+			<Text>Value Spawner (Gold / Gold-per-turn / Faith / Favor)</Text>
+		</Row>
+		<Row Tag="LOC_VS_MOD_TEASER" Language="en_US">
+			<Text>Type an amount to conjure gold, gold per turn, faith and diplomatic favor.</Text>
+		</Row>
+		<Row Tag="LOC_VS_MOD_DESCRIPTION" Language="en_US">
+			<Text>Type an amount in the in-game panel to spawn gold, gold per turn, faith or diplomatic favor.[NEWLINE][NEWLINE]A "Values" button sits below the top bar; open it, enter an amount, and press the matching button.[NEWLINE]Negative amounts subtract (except gold per turn); use "Clear per-turn gold" to stop the recurring payment.[NEWLINE]Per-turn gold is paid straight into your treasury at the start of each of your turns; it is not shown in the top bar's per-turn income number.[NEWLINE][NEWLINE]Requires the Gathering Storm ruleset, since diplomatic favor only exists there; the mod does not load otherwise.[NEWLINE]Single-player recommended; games with mods do not unlock achievements.</Text>
+		</Row>
+	</LocalizedText>
+</GameData>

@@ -1,0 +1,8 @@
+* text=auto
+
+# Civ6 的 modinfo 解析按 CRLF 切行 —— 这些文件在仓库里必须保持 CRLF
+*.modinfo text eol=crlf
+*.lua     text eol=crlf
+*.xml     text eol=crlf
+
+*.md      text eol=lf

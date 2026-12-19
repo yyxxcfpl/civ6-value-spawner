@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Context ColorSet="Beige_Black" FontStyle="Shadow">
+
+	<GridButton ID="VS_ToggleButton" Anchor="R,T" Offset="-10,96" Size="150,41" Style="MainButton"
+		String="LOC_VS_OPEN_BUTTON" ToolTip="LOC_VS_OPEN_BUTTON_TT" />
+
+	<Grid ID="VS_Panel" Anchor="C,C" Offset="0,0" Size="520,auto" Style="DropShadow2"
+		Color="255,255,255,200" AutoSizePadding="20,20" ConsumeMouse="1">
+		<Grid ID="VS_Window" Size="500,auto" Style="WindowFrameTitle" AutoSizePadding="0,13">
+			<Stack ID="VS_RootStack" StackGrowth="Down" Padding="10" Anchor="C,T" WrapWidth="500">
+				<Label ID="VS_Title" Style="WindowHeader" Anchor="C,T" String="LOC_VS_TITLE" />
+				<Label ID="VS_Balances" Style="FontNormal16" Anchor="C,T" WrapWidth="460" String="" />
+				<Label ID="VS_Hint" Style="FontNormal14" Anchor="C,T" WrapWidth="460" String="LOC_VS_HINT_LINE" />
+				<Grid ID="VS_AmountFrame" Style="EditTextButton" Size="220,26" Anchor="C,T">
+					<EditBox ID="VS_Amount" Style="EditTextArea" Size="parent-34,22" Anchor="R,C"
+						Offset="6,0" MaxLength="10" EditMode="1" KeepFocus="1" FocusStop="1"
+						CallOnChar="1" ConsumeMouse="1" String="100" />
+				</Grid>
+				<Stack ID="VS_ButtonStack" StackGrowth="Right" Padding="8" Anchor="C,T" WrapWidth="470">
+					<GridButton ID="VS_GoldButton" Size="220,41" Style="MainButton"
+						String="LOC_VS_GOLD_BUTTON" ToolTip="LOC_VS_GOLD_BUTTON_TT" />
+					<GridButton ID="VS_GoldPerTurnButton" Size="220,41" Style="MainButton"
+						String="LOC_VS_GOLD_PER_TURN_BUTTON" ToolTip="LOC_VS_GOLD_PER_TURN_BUTTON_TT" />
+					<GridButton ID="VS_FaithButton" Size="220,41" Style="MainButton"
+						String="LOC_VS_FAITH_BUTTON" ToolTip="LOC_VS_FAITH_BUTTON_TT" />
+					<GridButton ID="VS_FavorButton" Size="220,41" Style="MainButton"
+						String="LOC_VS_FAVOR_BUTTON" ToolTip="LOC_VS_FAVOR_BUTTON_TT" />
+				</Stack>
+				<Label ID="VS_Status" Style="FontNormal16" Anchor="C,T" WrapWidth="460" String="" />
+				<Stack ID="VS_BottomStack" StackGrowth="Right" Padding="8" Anchor="C,T" WrapWidth="470">
+					<GridButton ID="VS_ClearButton" Size="180,37" Style="ButtonRed"
+						String="LOC_VS_CLEAR_BUTTON" ToolTip="LOC_VS_CLEAR_BUTTON_TT" />
+					<GridButton ID="VS_CloseButton" Size="180,37" Style="MainButton"
+						String="LOC_VS_CLOSE_BUTTON" />
+				</Stack>
+			</Stack>
+		</Grid>
+	</Grid>
+</Context>
